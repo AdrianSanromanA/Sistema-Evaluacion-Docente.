@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 node_modules/
 Back/.env
 .env
 *.log
+=======
+.env
+node_modules/
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71

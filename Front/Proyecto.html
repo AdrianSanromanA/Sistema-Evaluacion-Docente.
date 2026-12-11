@@ -38,11 +38,19 @@
             <select id="roleSelect">
               <option value="alumno">Alumno</option>
               <option value="coordinador">Coordinador Académico</option>
+<<<<<<< HEAD
+=======
+              <option value="docente">Docente</option>
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
               <option value="admin">Administrador</option>
             </select>
           </div>
           <button type="submit" class="btn">Ingresar</button>
+<<<<<<< HEAD
 
+=======
+          
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
           <div class="links-container">
             <a onclick="showScreen('screen-registro')">Registrar Cuenta</a>
             <a onclick="showScreen('screen-cambiar-pass')">Cambiar Contraseña</a>
@@ -69,6 +77,10 @@
             <select id="regRole">
               <option value="alumno">Alumno</option>
               <option value="coordinador">Coordinador Académico</option>
+<<<<<<< HEAD
+=======
+              <option value="docente">Docente</option>
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
               <option value="admin">Administrador</option>
             </select>
           </div>
@@ -108,11 +120,16 @@
         <p><strong>Estatus:</strong> <span id="estatus-texto">Pendientes evaluaciones del ciclo lectivo actual.</span></p>
         <br>
         <div class="progress-bar">
+<<<<<<< HEAD
           <div id="progress-fill" class="progress-fill" style="width: 0%;">0% Completado</div>
+=======
+          <div id="progress-fill" class="progress-fill" style="width: 50%;">50% Completado</div>
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
         </div>
       </div>
 
       <div class="card">
+<<<<<<< HEAD
         <h2>Docentes y Materias a Calificar</h2>
         <table>
           <thead>
@@ -132,13 +149,42 @@
         <p id="eval-detalle" style="margin-bottom: 10px; font-weight: bold; color: #333;"></p>
         <p style="margin-bottom: 15px; color: #666;">Selecciona el valor correspondiente a cada aspecto (0: Muy Deficiente - 10: Excelente).</p>
 
+=======
+          <h2>Docentes a Evaluar</h2>
+
+          <table>
+              <thead>
+                  <tr>
+                      <th>Materia</th>
+                      <th>Docente</th>
+                      <th>Estatus</th>
+                      <th>Acción</th>
+                  </tr>
+              </thead>
+
+              <tbody id="tabla-docentes-body">
+              </tbody>
+
+          </table>
+      </div>
+
+      <!-- Cuestionario de Evaluación -->
+      <div id="eval-form-card" class="card" style="display: none;">
+        <h2 id="eval-title">Cuestionario de Evaluación Docente</h2>
+        <p style="margin-bottom: 15px; color: #666;">Selecciona el valor correspondiente a cada aspecto (0: Muy Deficiente - 10: Excelente).</p>
+        
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
         <form id="form-evaluacion" onsubmit="event.preventDefault(); submitEvaluation();">
           <div class="question-item">
             <p>1. Dominio de la materia</p>
             <div class="options-group">
               <label><input type="radio" name="q1" value="0" required> 0</label>
               <label><input type="radio" name="q1" value="2.5"> 2.5</label>
+<<<<<<< HEAD
               <label><input type="radio" name="q1" value="5"> 5.0</label>
+=======
+              <label><input type="radio" name="q1" value="5.0"> 5.0</label>
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
               <label><input type="radio" name="q1" value="7.5"> 7.5</label>
               <label><input type="radio" name="q1" value="10"> 10</label>
             </div>
@@ -149,7 +195,11 @@
             <div class="options-group">
               <label><input type="radio" name="q2" value="0" required> 0</label>
               <label><input type="radio" name="q2" value="2.5"> 2.5</label>
+<<<<<<< HEAD
               <label><input type="radio" name="q2" value="5"> 5.0</label>
+=======
+              <label><input type="radio" name="q2" value="5.0"> 5.0</label>
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
               <label><input type="radio" name="q2" value="7.5"> 7.5</label>
               <label><input type="radio" name="q2" value="10"> 10</label>
             </div>
@@ -160,7 +210,11 @@
             <div class="options-group">
               <label><input type="radio" name="q3" value="0" required> 0</label>
               <label><input type="radio" name="q3" value="2.5"> 2.5</label>
+<<<<<<< HEAD
               <label><input type="radio" name="q3" value="5"> 5.0</label>
+=======
+              <label><input type="radio" name="q3" value="5.0"> 5.0</label>
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
               <label><input type="radio" name="q3" value="7.5"> 7.5</label>
               <label><input type="radio" name="q3" value="10"> 10</label>
             </div>
@@ -171,7 +225,11 @@
             <div class="options-group">
               <label><input type="radio" name="q4" value="0" required> 0</label>
               <label><input type="radio" name="q4" value="2.5"> 2.5</label>
+<<<<<<< HEAD
               <label><input type="radio" name="q4" value="5"> 5.0</label>
+=======
+              <label><input type="radio" name="q4" value="5.0"> 5.0</label>
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
               <label><input type="radio" name="q4" value="7.5"> 7.5</label>
               <label><input type="radio" name="q4" value="10"> 10</label>
             </div>
@@ -182,23 +240,39 @@
             <div class="options-group">
               <label><input type="radio" name="q5" value="0" required> 0</label>
               <label><input type="radio" name="q5" value="2.5"> 2.5</label>
+<<<<<<< HEAD
               <label><input type="radio" name="q5" value="5"> 5.0</label>
+=======
+              <label><input type="radio" name="q5" value="5.0"> 5.0</label>
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
               <label><input type="radio" name="q5" value="7.5"> 7.5</label>
               <label><input type="radio" name="q5" value="10"> 10</label>
             </div>
           </div>
 
+<<<<<<< HEAD
           <button type="submit" class="btn">Guardar Evaluación en MySQL</button>
+=======
+          <button type="submit" class="btn">Enviar Evaluación a MySQL</button>
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
         </form>
       </div>
     </div>
 
     <!-- PANTALLA 3: DASHBOARD COORDINACIÓN -->
     <div id="screen-coordinacion" class="screen">
+<<<<<<< HEAD
       <div class="card">
         <h2 id="titulo-coordinacion">Panel de Coordinación Académica</h2>
         <p id="subtitulo-area" style="margin-bottom: 15px; color: #555; font-weight: bold;">Cargando área académica...</p>
 
+=======
+      <!-- Tarjeta NUEVA con el área y la tabla filtrada de docentes -->
+      <div class="card">
+        <h2 id="titulo-coordinacion">Panel de Coordinación Académica</h2>
+        <p id="subtitulo-area" style="margin-bottom: 15px; color: #555; font-weight: bold;">Cargando área académica...</p>
+        
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
         <table>
           <thead>
             <tr>
@@ -216,6 +290,7 @@
       </div>
 
       <div class="card">
+<<<<<<< HEAD
         <h2>Modificar Docentes y Materias</h2>
         <div class="form-group">
           <label>Seleccionar Curso</label>
@@ -237,6 +312,8 @@
       </div>
 
       <div class="card">
+=======
+>>>>>>> 9a704d792dc4872ec8bf070eabf88d1c446b6d71
         <h2>Dashboard de Seguimiento de Evaluaciones</h2>
         <div style="display: flex; gap: 10px; margin-bottom: 15px;">
           <select id="filterCarrera" onchange="updateDashboardMetrics()" style="padding: 5px;">
